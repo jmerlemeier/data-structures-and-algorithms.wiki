@@ -79,6 +79,7 @@ class Node {
 
 ### Breadth first traversal
 
+- Use an array
 - Use a queue (always enqueue Left first), go by levels
  1. enqueue our superroot 
  2. dequeue our superroot
